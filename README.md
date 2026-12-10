@@ -34,6 +34,7 @@ Link frames to show navigation or interactions.
 Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -292,7 +293,7 @@ Select the specific frame while generating code using Anima plugin.
     </main>
 </body>
 </html>
-
+```
 ## OUTPUT:
 ![alt text](<Screenshot 2026-12-09 232301.png>)
 ![alt text](<Screenshot 2026-12-09 232333.png>)
